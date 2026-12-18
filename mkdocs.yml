@@ -16,13 +16,25 @@ nav:
       - ADR-002 Коды возврата: adr/002-exit-codes.md
       - ADR-003 Логирование: adr/003-logging.md
   - API (CLI): api.md
+  - Матрица трассировки: traceability.md
   - CHANGELOG: changelog.md
 markdown_extensions:
   - admonition
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.details
   - pymdownx.tabbed:
       alternate_style: true
   - tables
   - toc:
       permalink: true
+      # поддержка кириллицы в якорях заголовков
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+validation:
+  links:
+    anchors: warn

@@ -30,6 +30,19 @@ pytest
 
 ## Документация
 
+Документы лежат в `docs/` (трек B: ISO/IEC/IEEE + docs-as-code):
+
+- [Обзор](docs/README.md)
+- [Руководство пользователя](docs/user-guide.md)
+- [Runbook](docs/runbook.md)
+- [Архитектура](docs/architecture.md)
+- [ADR](docs/adr/001-yaml-config.md): [001](docs/adr/001-yaml-config.md), [002](docs/adr/002-exit-codes.md), [003](docs/adr/003-logging.md)
+- [API (CLI)](docs/api.md)
+- [Матрица трассировки](docs/traceability.md)
+- [CHANGELOG](CHANGELOG.md), [CONTRIBUTING](CONTRIBUTING.md)
+
+Проверка соответствия документов коду: `python tools/verify_examples.py`.
+
 Сайт документации (MkDocs Material):
 
 ```bash
