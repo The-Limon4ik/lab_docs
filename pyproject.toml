@@ -1,0 +1,10 @@
+[project]
+name = "docs-lab"
+version = "0.1.0"
+description = "Lab: software documentation"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-q"

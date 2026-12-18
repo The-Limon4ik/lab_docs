@@ -1,0 +1,18 @@
+tariffs:
+  base_cost: 200
+  weight_included_kg: 1
+  weight_per_extra_kg: 50
+  distance_included_km: 10
+  distance_per_extra_km: 20
+  express_markup: 0.30
+  insurance_markup: 0.05
+
+limits:
+  weight_min: 0.1
+  weight_max: 50
+  distance_min: 1
+  distance_max: 1000
+
+logging:
+  file: delivery.log
+  level: INFO

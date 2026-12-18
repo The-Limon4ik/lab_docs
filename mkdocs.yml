@@ -1,0 +1,28 @@
+site_name: delivery-cli — документация
+site_description: Лабораторная работа «Документирование ПО»
+theme:
+  name: material
+  language: ru
+  features:
+    - navigation.sections
+    - content.code.copy
+nav:
+  - Обзор: README.md
+  - Архитектура: architecture.md
+  - Руководство пользователя: user-guide.md
+  - Runbook: runbook.md
+  - ADR:
+      - ADR-001 YAML для конфига: adr/001-yaml-config.md
+      - ADR-002 Коды возврата: adr/002-exit-codes.md
+      - ADR-003 Логирование: adr/003-logging.md
+  - API (CLI): api.md
+  - CHANGELOG: changelog.md
+markdown_extensions:
+  - admonition
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - toc:
+      permalink: true
